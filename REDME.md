@@ -32,9 +32,9 @@ Il illustre les bonnes pratiques d’intégration web :
 
 ## Liens utiles :
 
-- Lien du dépôt GitHub : 
+- Lien du dépôt GitHub : https://github.com/Abdallah-Alher/Huddle_Landing_Page.git
 
-- Lien de la page hébergée : 
+- Lien de la page hébergée : https://abdallah-alher.github.io/Huddle_Landing_Page/
 
 ## Captures 
 
